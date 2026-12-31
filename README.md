@@ -1,16 +1,50 @@
-# 💫 About Me:
-🔭 I’m currently working on<br><br>Building Sentinel AI – an AI-powered system for scam & fraud detection<br>Improving full-stack skills (Python backend + clean UI)<br><br>👯 I’m looking to collaborate on<br><br>AI projects related to cybersecurity, fraud detection, or automation<br>Hackathon projects involving real-world problem solving<br><br>🤝 I’m looking for help with<br><br>Improving model accuracy and scam classification logic<br>Deploying AI projects at scale (cloud & performance)<br><br>🌱 I’m currently learning<br><br>Machine Learning fundamentals<br>Data Science with Python<br>Cybersecurity concepts & secure systems<br>Git, GitHub & clean project architecture<br><br>💬 Ask me about<br><br>Sentinel AI<br>Beginner-friendly AI & Python<br>Hackathon project ideas<br>How to start building projects with weak basics<br><br>
+# Hi, I'm Anshul Kumar
 
+**Computer Science Undergraduate | Python & SQL | Aspiring AI/Backend Engineer**
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/anshul__kumar09) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kpsanshulkumar8g@gmail.com) 
+B.Tech in Cloud Technology and Information Security at JAIN (Deemed-to-be University), Bengaluru (2025–2029).
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=flat-square&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat-square&logo=adobe%20photoshop&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=flat-square&logo=xbox&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=flat-square&logo=unrealengine&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=flat-square&logo=nVIDIA&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=anshul-kumar07&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=anshul-kumar07&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=anshul-kumar07&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+I am interested in building reliable software and applying data science, AI and cloud technologies to real-world problems. I'm currently strengthening my programming fundamentals and pursuing hands-on engineering experience through projects and hackathons.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Technical Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+- **Programming:** Python, Object-Oriented Programming
+- **Databases:** MySQL and relational database fundamentals
+- **Data Analysis:** NumPy, Pandas
+
+## Currently Learning
+
+- Data Structures and Algorithms
+- Backend development and REST APIs
+- Statistics and Machine Learning
+- Git and software engineering practices
+- Cloud computing and information security
+
+## Featured Projects
+
+| Project | Description |
+|---|---|
+| [Sentinel AI 2.0](https://github.com/anshul-kumar07/Sentinal-AI-Razorpay-Edition) | AI-assisted hackathon prototype for financial fraud and phishing detection, developed for the Razorpay Buildathon. |
+| [NERA](https://github.com/anshul-kumar07/nera) | Smart India Hackathon project focused on emergency logistics, route intelligence and incident monitoring. |
+| [Library Management System](https://github.com/anshul-kumar07/Python-Mini-Project) | Python group project exploring OOP, file handling and data management. |
+| [Python Learning](https://github.com/anshul-kumar07/Python-Learning) | A repository documenting my Python and data science learning journey. |
+
+## Career Interests
+
+- Software Engineering
+- Backend Development
+- Applied AI and Data Science
+- Cloud and Cybersecurity
+
+**Open to summer 2027 internships** where I can contribute to real engineering projects, learn from experienced developers and strengthen my technical skills.
+
+## Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/anshul-kumar-081806364)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:kpsanshulkumar8g@gmail.com)
 
